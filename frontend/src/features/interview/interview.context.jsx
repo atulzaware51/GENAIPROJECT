@@ -1,6 +1,5 @@
-import { createContext, useState } from "react";
-
-export const InterviewContext = createContext();
+import { useState } from "react";
+import { InterviewContext } from "./interview.context.state";
 
 export const InterviewProvider = ({ children }) => {
   const [loading, setLoading] = useState(false);

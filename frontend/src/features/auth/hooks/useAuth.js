@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { AuthContext } from "../auth.context.jsx";
+import { AuthContext } from "../auth.context.state";
 import { login, register, logout } from "../services/auth.api";
 
 export const useAuth = () => {

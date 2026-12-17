@@ -1,6 +1,6 @@
 import { getAllInterviewReports, generateInterviewReport, getInterviewReportById, generateResumePdf } from "../services/interview.api"
 import { useCallback, useContext } from "react"
-import { InterviewContext } from "../interview.context.jsx"
+import { InterviewContext } from "../interview.context.state"
 
 const normalizeReport = (report) => {
     if (!report) return null
