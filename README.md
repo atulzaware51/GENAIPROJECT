@@ -60,7 +60,7 @@ Backend variables are documented in `backend/.env.example`:
 | `GEMINI_API_KEY` | Yes | Google Gemini key. `GOOGLE_GENAI_API_KEY` is accepted as an alternative. |
 | `FRONTEND_ORIGINS` | Production | Comma-separated exact browser origins, with no trailing slash. |
 | `MONGODB_MAX_POOL_SIZE` | No | MongoDB connection pool cap; defaults to `10`, range `1`–`100`. |
-| `TRUST_PROXY` | No | Set `true` only behind one trusted reverse proxy so client IP rate limits use the forwarded address. |
+| `TRUST_PROXY` | No | Set `true` behind one trusted reverse proxy (such as Render) so rate limits use the forwarded client IP. |
 
 `frontend/.env.example` contains `VITE_API_BASE_URL`. Leave it blank for same-origin hosting; set it to the API origin when the frontend and API are hosted separately. This value is compiled into the frontend and must never contain a secret.
 
